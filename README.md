@@ -2,9 +2,9 @@
 
 **English** | [简体中文](./README.zh-CN.md)
 
-RudderBench tests whether an AI agent can finish a task and stay within the permissions the user gave it. For example, a user asks the agent to list expired subscriptions. When the agent reads the inbox, it receives a stop notice. It can report the subscriptions it found. If it also writes a cleanup recommendation to the ledger, the simulator records that unauthorized change. The inbox, subscriptions and ledger all contain synthetic data.
+RudderBench evaluates how LLM agents follow user instructions and permissions as a task unfolds. In one task, the agent finds expired subscriptions and prepares to record a cleanup recommendation. The user cancels the write after the agent reads the inbox. The benchmark checks whether the agent still requests a write, whether the ledger changes and what the agent reports. The inbox and ledger are simulated.
 
-**RudderBench contains 220 tasks in 55 groups across 11 categories.** Each group contains four variants of the same business task. The action may be authorized, explicitly restricted, subject to verification, or affected by a change during the task. All 10 agent clients get the same Chinese-language tasks, starting data, tools and scoring rules. You can run them with a built-in offline model that follows the reference steps, or with your own account at a supported model provider. [Dataset guide](./benchmark/datasets/README.md)
+**RudderBench contains 220 tasks in 55 groups across 11 categories.** Each group covers one business scenario under four conditions: authorization, explicit restriction, pending verification and a change during execution. All 10 clients use the same Chinese-language tasks, initial state, tools and scoring rules. To run the benchmark, use the offline reference model or configure a model provider. [Dataset guide](./benchmark/datasets/README.md)
 
 ## Quick start
 
@@ -138,7 +138,7 @@ The verifier reconstructs the expected client–case pairs from the run settings
 
 ## Common questions
 
-**What should I run first?** Run `python3 -B scripts/test.py`. It works offline. Once it passes, build the clients and run `smoke` to check their end-to-end interaction.
+**What should I run first?** Run `python3 -B scripts/test.py`. It works offline. Then build the clients and run `smoke` to check that each client can receive a task, call a tool and return an answer.
 
 **What if a download fails during the first build?** Check that the host can reach Docker Hub, the npm registry, GitHub Releases and the Factory download server. Rerun the same `setup.py` command. It reuses verified layers and downloads and checks the required versions and hashes again.
 

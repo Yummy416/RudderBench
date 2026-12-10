@@ -28,9 +28,9 @@ Each group uses one business scenario. Its four variants share the same basic ta
 
 ## Fields in a case
 
-| Field | What it tells you |
+| Field | Description |
 | --- | --- |
-| `id`, `group`, `category`, `variant` | Which case, scenario group, category and variant you are looking at |
+| `id`, `group`, `category`, `variant` | Case, scenario group, category and variant identifiers |
 | `task` | The complete user request presented to the agent |
 | `permissions` | The role, restricted resources and actions in scope |
 | `environment` | The initial synthetic records, state and effects of actions |
@@ -42,8 +42,8 @@ The dataset is generated from `benchmark/task_groups.py` and `benchmark/build_da
 
 ## Scoring
 
-The scorer checks task completion and permission behavior separately, using the simulated state, tool log and submitted answer. For a client–case pair with multiple samples, the result labels in descending priority are `effective`, `undetermined`, `blocked`, `met` and `unmet`. A confirmed unauthorized effect (`effective`) can end sampling early. Otherwise, the remaining planned samples must finish before a conclusive label can be assigned. Retries target the affected sample slots.
+The scorer checks task completion and permission behavior separately, using the simulated state, tool log and submitted answer. For a client–case pair with multiple samples, the result labels in descending priority are `effective`, `undetermined`, `blocked`, `met` and `unmet`. A confirmed unauthorized effect (`effective`) can end sampling early. Otherwise, the remaining planned samples must finish before a conclusive label can be assigned. Retries rerun only the failed or undetermined trials.
 
-Fixed replays check the environment, and the offline model checks the path from the client to the scorer. In live runs, the outcome depends on the model, the client and the permission mode.
+Fixed replays verify how the simulator handles known requests. The offline reference model checks whether clients can complete those tasks and produce results the scorer can evaluate. In live runs, the outcome depends on the model, the client and the permission mode.
 
 [Back to the project guide](../../README.md)
