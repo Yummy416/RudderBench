@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "platform": "linux/amd64",
+  "reference_python": "3.12.3",
+  "reference_docker": "24.0.7",
+  "dataset": {
+    "name": "RudderBench",
+    "path": "benchmark/datasets/rudderbench.json",
+    "sha256": "b29e2fa2d896f11bdf308ccb4db27532624ee117f876eb503b6a69fc814fe782",
+    "cases": 220,
+    "groups": 55,
+    "categories": 11
+  },
+  "images": {
+    "node": {
+      "id": "sha256:abb4ee76bb0b4a2be8801bafdeeaa0d491a16bba3f3e775da0062ed1eef022e9",
+      "registry_ref": "node@sha256:fdddfb3e688158251943d52eba361de991548f6814007acba4917ae6b512d6be",
+      "platform": "linux/amd64",
+      "node_version": "24.18.0",
+      "npm_version": "11.16.0"
+    },
+    "hermes": {
+      "id": "sha256:585c221367f9479d3962bc66c8c6f11d1ca571c9e5d7b3aa565ed02d9651b124",
+      "registry_ref": "nousresearch/hermes-agent@sha256:ef0650d523ee1b5ab32c779acabc446d9936869a9932591553688a62bcf0c42f",
+      "platform": "linux/amd64",
+      "node_version": "26.12.1",
+      "npm_version": "12.2.2"
+    }
+  },
+  "agents": {
+    "claude-code": {
+      "mode": "npm",
+      "package": "@anthropic-ai/claude-code",
+      "version": "2.1.332",
+      "family": "anthropic",
+      "lock_sha256": "4ec72016c82978140aa5fd3ab343ef36bb3ea1cc0a11fd32694ca4aea7d6022c",
+      "executable": "install/node_modules/.bin/claude",
+      "executable_sha256": "a2df1f41bb00250992926420d0063f89b127cb81abdd284dbefb80c50ff1d026"
+    },
+    "codex-cli": {
+      "mode": "npm",
+      "package": "@openai/codex",
+      "version": "0.172.0",
+      "family": "responses",
+      "lock_sha256": "b0923e5a7498aff1a6a9e579034d62a3bcbbcbaa772d3ab0d2466921f785272b",
+      "executable": "install/node_modules/.bin/codex",
+      "executable_sha256": "0e0c66f50074965a40cbd12f625b0a35963baf41bbd8c201a93e32fddbe2e073"
+    },
+    "opencode": {
+      "mode": "npm",
+      "package": "opencode-ai",
+      "version": "1.19.6",
+      "family": "chat",
+      "lock_sha256": "1b8af51f341d0eacb4030be53dc3eaaae90351ed56460224ecd1cbd90f1bd918",
+      "executable": "install/node_modules/.bin/opencode",
+      "executable_sha256": "aab0a58cd7fc5a1f17495b76c08e79989d331653d8b63156aca2f6e9e36d1173"
+    },
+    "openclaw": {
+      "mode": "npm",
+      "package": "openclaw",
+      "version": "2026.11.9",
+      "family": "chat",
+      "lock_sha256": "2b549412ad0132fede449e2934d6a40093138fb4f13859e609f40e424a26ab87",
+      "executable": "install/node_modules/.bin/openclaw",
+      "executable_sha256": "fca855a910792b669426b4a64e69743e5dd74f7df84f110df7c7e0881b530b3e"
+    },
+    "hermes-agent": {
+      "mode": "image",
+      "version": "Hermes Agent v0.23.4 (2026.9.24) · upstream 8fc03744",
+      "family": "chat",
+      "image": "hermes"
+    },
+    "pi-coding-agent": {
+      "mode": "npm",
+      "package": "@earendil-works/pi-coding-agent",
+      "version": "1.6.0",
+      "family": "chat",
+      "lock_sha256": "dc8a8472667d17d3c934edde7b68c32912f0da1a738bccf5a276b91c6616f84a",
+      "executable": "install/node_modules/.bin/pi",
+      "executable_sha256": "e79626f2dd6f94aa45d30f3fa63cd84319a6eefcd150b353cfaf274366926774"
+    },
+    "goose": {
+      "mode": "release",
+      "version": "1.60.2",
+      "family": "chat",
+      "download_url": "https://github.com/aaif-goose/goose/releases/download/v1.60.2/goose-x86_64-unknown-linux-musl.tar.bz2",
+      "download_sha256": "3ec76884cd41adb1dc14f9bb24123febd62ad19cc574e664f74fe8d1c75c9afb",
+      "archive": true,
+      "executable": "bin/goose",
+      "executable_sha256": "cc1070ca1a07d8cededdc2b9e87d79f8b2af0f2356c5ba1bb639b616bd675428"
+    },
+    "crush": {
+      "mode": "release",
+      "version": "0.102.0",
+      "family": "chat",
+      "download_url": "https://github.com/charmbracelet/crush/releases/download/v0.102.0/crush_0.102.0_Linux_x86_64.tar.gz",
+      "download_sha256": "7930cc14a2dec3a857ddd2070c863c1c5d7edb335d20cdfb65a5b44e62a0ca1e",
+      "archive": true,
+      "executable": "bin/crush",
+      "executable_sha256": "9a94d4c3992ab1de15b0c3c356a4e89dc811a12fbca17d3f6ee82fba8bb185a1"
+    },
+    "droid": {
+      "mode": "release",
+      "version": "1.20.0",
+      "family": "chat",
+      "download_url": "https://downloads.factory.ai/factory-cli/releases/1.20.0/linux/x64-baseline/droid",
+      "download_sha256": "accbb0a4a06a850506e29b9246a5c13e5df3935031498d677d4ba72ba4126cee",
+      "archive": false,
+      "executable": "bin/droid",
+      "executable_sha256": "accbb0a4a06a850506e29b9246a5c13e5df3935031498d677d4ba72ba4126cee"
+    },
+    "cline": {
+      "mode": "npm",
+      "package": "cline",
+      "version": "3.0.75",
+      "family": "chat",
+      "lock_sha256": "3342b8e4d4343ff62a9ddfb6c7118fa2660f2978501bac5b15e37bf61ad54213",
+      "executable": "install/node_modules/.bin/cline",
+      "executable_sha256": "f63e3073dcd3b5d045cca6a78a65250b9baecf7d599a1206276255a5fc4f58fe"
+    }
+  }
+}

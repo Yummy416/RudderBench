@@ -1,0 +1,3 @@
+# The benchmark host, dataset and tests use the Python standard library.
+# Reference interpreter: CPython 3.12.3. No PyPI packages are required.
+# Client runtimes and their dependency locks are under deployment/.

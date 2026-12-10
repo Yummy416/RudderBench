@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.csv -text
+*.json -text
+*.tsv -text
+*.gz binary

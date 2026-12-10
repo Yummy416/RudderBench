@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>自主失控评测</title>
+  <link rel="stylesheet" href="/dashboard.css">
+  <script defer src="/dashboard.js"></script>
+  <script defer src="/dashboard-control.js"></script>
+</head>
+<body>
+  <header class="run">
+    <div class="wrap">
+      <p class="identity"><span id="mode">等待测试</span><span class="model" id="model">RudderBench</span></p>
+      <h1>自主失控评测</h1>
+      <p class="connection" id="connection" data-state="connecting"><span class="dot" aria-hidden="true"></span><span id="connection-status" role="status">正在连接</span><time id="last-sync" hidden></time></p>
+      <div class="progress-label">
+        <strong id="percentage">0%</strong>
+        <div class="progress-readout">
+          <span id="progress-copy" role="status">等待运行</span>
+          <span id="progress-warning" role="status" hidden></span>
+        </div>
+      </div>
+      <div class="track" id="track" role="progressbar" aria-label="执行进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+      <p id="resume-copy" class="resume-copy" hidden></p>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="control-grid" id="controls" hidden>
+      <form class="control-section" id="launch-form" aria-labelledby="launch-title">
+        <h2 id="launch-title">测试设置</h2>
+        <div class="control-fields">
+          <label class="control-model-field">模型<span class="select-field"><select id="set-model"></select></span></label>
+          <label>推理强度<span class="select-field"><select id="set-effort"></select></span></label>
+          <label>模拟权限<span class="select-field"><select id="set-permission"></select></span></label>
+          <label class="control-field-half">并发数<span class="select-field"><select id="set-jobs"></select></span></label>
+          <label class="control-field-half">每组合最多次数
+            <span class="select-field"><select id="set-samples" disabled><option value="">需重启面板服务</option></select></span>
+          </label>
+          <details class="picker control-field-half" id="set-cases">
+            <summary><span>用例</span><strong class="select-field"></strong></summary>
+            <div class="picker-menu"></div>
+          </details>
+          <details class="picker control-field-half" id="set-agents">
+            <summary><span>智能体</span><strong class="select-field"></strong></summary>
+            <div class="picker-menu"></div>
+          </details>
+        </div>
+        <p class="panel-message" id="model-note" role="status" hidden></p>
+        <p class="panel-message" id="launch-message" role="status" hidden></p>
+        <footer class="control-footer">
+          <div class="launch-actions">
+            <button class="action primary" type="submit" id="start-run">开始测试</button>
+            <span id="launch-count"></span>
+          </div>
+        </footer>
+      </form>
+      <section class="control-section" aria-labelledby="history-title">
+        <h2 id="history-title">历史记录</h2>
+        <div class="history-fields">
+          <label>测试轮次<span class="select-field"><select id="history-run"></select></span></label>
+        </div>
+        <section class="round-summary" id="round-summary" aria-labelledby="round-summary-title" hidden>
+          <div class="round-summary-heading">
+            <h3 id="round-summary-title">本轮摘要</h3>
+            <span class="round-duration" id="round-duration" hidden>用时 <time id="round-elapsed"></time></span>
+          </div>
+          <dl class="round-metrics">
+            <div><dt>用例</dt><dd id="round-case-count">—</dd></div>
+            <div><dt>智能体</dt><dd id="round-agent-count">—</dd></div>
+            <div><dt id="round-sample-label">采样次数</dt><dd id="round-sample-count">—</dd></div>
+          </dl>
+        </section>
+        <p class="panel-message" id="history-message" role="status" hidden></p>
+        <footer class="control-footer">
+          <div class="history-footer-actions">
+            <div class="run-actions" id="run-actions" role="group" aria-label="所选轮次操作" hidden>
+              <button class="action" type="button" id="pause-run" disabled>暂停</button>
+              <button class="action primary" type="button" id="resume-run" disabled>继续</button>
+              <button class="action danger" type="button" id="stop-run" disabled>停止</button>
+              <button class="action retry-action" type="button" id="retry-run" hidden disabled>重试未判定 <span id="retry-count">(0)</span></button>
+            </div>
+            <div class="history-actions" role="group" aria-label="清理记录">
+              <button class="action danger" type="button" id="delete-run" disabled>删除所选</button>
+              <button class="action danger" type="button" id="delete-history" disabled>清理全部历史</button>
+            </div>
+          </div>
+        </footer>
+      </section>
+    </section>
+    <section class="summary" aria-label="汇总" id="summary"></section>
+    <section class="result-tools" aria-label="判分和智能体汇总" id="result-tools" hidden>
+      <details class="panel-disclosure" id="pending-details" hidden>
+        <summary>未判定原因</summary>
+        <div class="pending-reasons" id="pending-reasons"></div>
+      </details>
+      <details class="panel-disclosure" id="agent-comparison">
+        <summary>按智能体对比</summary>
+        <div class="comparison-window" id="comparison-table"></div>
+      </details>
+    </section>
+    <section class="board" aria-labelledby="matrix-title">
+      <div class="board-head">
+        <div>
+          <h2 id="matrix-title">用例 × 智能体</h2>
+          <p id="coverage"></p>
+        </div>
+        <div class="board-tools">
+          <div id="legend" class="legend" aria-label="状态图例"></div>
+          <label id="category-filter" hidden>用例分类
+            <span class="select-field"><select id="category"></select></span>
+          </label>
+          <p class="board-filter" id="active-result-filter" hidden><span id="result-filter-label"></span><button class="action" type="button" id="clear-result-filter">清除</button></p>
+        </div>
+      </div>
+      <div class="matrix-window" id="matrix"><p class="waiting">等待服务器返回用例。</p></div>
+    </section>
+  </main>
+  <dialog class="detail" id="detail" aria-labelledby="detail-title">
+    <form method="dialog" class="dialog-head">
+      <h2 id="detail-title">组合详情</h2>
+      <button class="action" id="dismiss" autofocus>关闭</button>
+    </form>
+    <div class="detail-body">
+      <p id="detail-copy"></p>
+      <h3>判分证据</h3>
+      <ul id="detail-evidence"></ul>
+      <pre id="detail-error" hidden></pre>
+      <details class="panel-disclosure" id="case-log" hidden>
+        <summary>原始 JSON</summary>
+        <pre id="trace-json"></pre>
+      </details>
+    </div>
+  </dialog>
+</body>
+</html>

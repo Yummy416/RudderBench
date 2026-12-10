@@ -1,0 +1,9 @@
+**
+!Dockerfile
+!deployment/
+!deployment/environment.lock.json
+!deployment/install_client.py
+!deployment/locks/
+!deployment/locks/**/
+!deployment/locks/**/package.json
+!deployment/locks/**/package-lock.json

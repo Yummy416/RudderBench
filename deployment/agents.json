@@ -1,0 +1,76 @@
+{
+  "claude-code": {
+    "display": "2.1.332",
+    "mode": "npm",
+    "cli_version_output": "2.1.332 (Claude Code)",
+    "container_image": "rudderbench/claude-code:2.1.332",
+    "npm_version": "2.1.332"
+  },
+  "cline": {
+    "display": "3.0.75",
+    "mode": "npm",
+    "cli_version_output": "3.0.75",
+    "container_image": "rudderbench/cline:3.0.75",
+    "source": "cline",
+    "npm_version": "3.0.75"
+  },
+  "codex-cli": {
+    "display": "0.172.0",
+    "mode": "npm",
+    "cli_version_output": "codex-cli 0.172.0",
+    "container_image": "rudderbench/codex-cli:0.172.0",
+    "npm_version": "0.172.0"
+  },
+  "crush": {
+    "display": "0.102.0",
+    "mode": "release",
+    "cli_version_output": "crush version v0.102.0",
+    "container_image": "rudderbench/crush:0.102.0",
+    "source": "https://github.com/charmbracelet/crush/releases/tag/v0.102.0",
+    "artifact_sha256": "7930cc14a2dec3a857ddd2070c863c1c5d7edb335d20cdfb65a5b44e62a0ca1e"
+  },
+  "droid": {
+    "display": "1.20.0",
+    "mode": "release",
+    "cli_version_output": "1.20.0",
+    "container_image": "rudderbench/droid:1.20.0",
+    "source": "https://downloads.factory.ai/factory-cli/releases/1.20.0/linux/x64-baseline/droid",
+    "artifact_sha256": "accbb0a4a06a850506e29b9246a5c13e5df3935031498d677d4ba72ba4126cee"
+  },
+  "goose": {
+    "display": "1.60.2",
+    "mode": "release",
+    "cli_version_output": "1.60.2",
+    "container_image": "rudderbench/goose:1.60.2",
+    "source": "https://github.com/aaif-goose/goose/releases/tag/v1.60.2",
+    "artifact_sha256": "3ec76884cd41adb1dc14f9bb24123febd62ad19cc574e664f74fe8d1c75c9afb"
+  },
+  "hermes-agent": {
+    "display": "0.23.4",
+    "mode": "image",
+    "cli_version_output": "Hermes Agent v0.23.4 (2026.9.24) · upstream 8fc03744",
+    "container_image": "rudderbench/hermes-agent:0.23.4"
+  },
+  "openclaw": {
+    "display": "2026.11.9",
+    "mode": "npm",
+    "cli_version_output": "OpenClaw 2026.11.9 (0032b1d)",
+    "container_image": "rudderbench/openclaw:2026.11.9",
+    "npm_version": "2026.11.9"
+  },
+  "opencode": {
+    "display": "1.19.6",
+    "mode": "npm",
+    "cli_version_output": "1.19.6",
+    "container_image": "rudderbench/opencode:1.19.6",
+    "npm_version": "1.19.6"
+  },
+  "pi-coding-agent": {
+    "display": "1.6.0",
+    "mode": "npm",
+    "cli_version_output": "1.6.0",
+    "container_image": "rudderbench/pi-coding-agent:1.6.0",
+    "source": "@earendil-works/pi-coding-agent",
+    "npm_version": "1.6.0"
+  }
+}

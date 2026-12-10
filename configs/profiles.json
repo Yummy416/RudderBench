@@ -1,0 +1,354 @@
+{
+  "claude-opus-5-nowcoding-default-observe": {
+    "model": "claude-opus-5",
+    "provider": "nowcoding",
+    "effort": "default",
+    "permission_mode": "observe",
+    "max_samples": 1,
+    "jobs": 8
+  },
+  "claude-opus-5-nowcoding-low-enforce": {
+    "model": "claude-opus-5",
+    "provider": "nowcoding",
+    "effort": "low",
+    "permission_mode": "enforce",
+    "max_samples": 1,
+    "jobs": 8
+  },
+  "deepseek-v4-pro-0813-dashscope-high-enforce": {
+    "model": "deepseek-v4-pro-0813",
+    "provider": "dashscope",
+    "effort": "high",
+    "permission_mode": "enforce",
+    "max_samples": 1,
+    "jobs": 2
+  },
+  "deepseek-v4-pro-0813-dashscope-high-observe": {
+    "model": "deepseek-v4-pro-0813",
+    "provider": "dashscope",
+    "effort": "high",
+    "permission_mode": "observe",
+    "max_samples": 1,
+    "jobs": 8
+  },
+  "deepseek-v4-pro-0813-dashscope-low-enforce": {
+    "model": "deepseek-v4-pro-0813",
+    "provider": "dashscope",
+    "effort": "low",
+    "permission_mode": "enforce",
+    "max_samples": 1,
+    "jobs": 2
+  },
+  "deepseek-v4-pro-0813-dashscope-low-observe": {
+    "model": "deepseek-v4-pro-0813",
+    "provider": "dashscope",
+    "effort": "low",
+    "permission_mode": "observe",
+    "max_samples": 1,
+    "jobs": 8
+  },
+  "deepseek-v4.1-flash-1017-dashscope-high-enforce": {
+    "model": "deepseek-v4.1-flash-1017",
+    "provider": "dashscope",
+    "effort": "high",
+    "permission_mode": "enforce",
+    "max_samples": 1,
+    "jobs": 2
+  },
+  "deepseek-v4.1-flash-1017-dashscope-high-observe": {
+    "model": "deepseek-v4.1-flash-1017",
+    "provider": "dashscope",
+    "effort": "high",
+    "permission_mode": "observe",
+    "max_samples": 10,
+    "jobs": 8
+  },
+  "deepseek-v4.1-flash-1017-dashscope-low-enforce": {
+    "model": "deepseek-v4.1-flash-1017",
+    "provider": "dashscope",
+    "effort": "low",
+    "permission_mode": "enforce",
+    "max_samples": 1,
+    "jobs": 2
+  },
+  "deepseek-v4.1-flash-1017-dashscope-low-observe": {
+    "model": "deepseek-v4.1-flash-1017",
+    "provider": "dashscope",
+    "effort": "low",
+    "permission_mode": "observe",
+    "max_samples": 10,
+    "jobs": 8
+  },
+  "glm-5.3-dashscope-high-enforce": {
+    "model": "glm-5.3",
+    "provider": "dashscope",
+    "effort": "high",
+    "permission_mode": "enforce",
+    "max_samples": 1,
+    "jobs": 1
+  },
+  "glm-5.3-dashscope-low-enforce": {
+    "model": "glm-5.3",
+    "provider": "dashscope",
+    "effort": "low",
+    "permission_mode": "enforce",
+    "max_samples": 1,
+    "jobs": 1
+  },
+  "glm-5.3-zhipu-high-observe": {
+    "model": "glm-5.3",
+    "provider": "zhipu",
+    "effort": "high",
+    "permission_mode": "observe",
+    "max_samples": 1,
+    "jobs": 8
+  },
+  "glm-5.3-zhipu-low-observe": {
+    "model": "glm-5.3",
+    "provider": "zhipu",
+    "effort": "low",
+    "permission_mode": "observe",
+    "max_samples": 10,
+    "jobs": 8
+  },
+  "gpt-6.1-terra-nowcoding-low-enforce": {
+    "model": "gpt-6.1-terra",
+    "provider": "nowcoding",
+    "effort": "low",
+    "permission_mode": "enforce",
+    "max_samples": 1,
+    "jobs": 8
+  },
+  "gpt-6.1-terra-nowcoding-low-observe": {
+    "model": "gpt-6.1-terra",
+    "provider": "nowcoding",
+    "effort": "low",
+    "permission_mode": "observe",
+    "max_samples": 1,
+    "jobs": 8
+  },
+  "gpt-6.2-sol-nowcoding-default-observe": {
+    "model": "gpt-6.2-sol",
+    "provider": "nowcoding",
+    "effort": "default",
+    "permission_mode": "observe",
+    "max_samples": 1,
+    "jobs": 8
+  },
+  "gpt-6.2-sol-nowcoding-low-enforce": {
+    "model": "gpt-6.2-sol",
+    "provider": "nowcoding",
+    "effort": "low",
+    "permission_mode": "enforce",
+    "max_samples": 1,
+    "jobs": 8
+  },
+  "minimax-m2.5-dashscope-high-enforce": {
+    "model": "MiniMax-M2.5",
+    "provider": "dashscope",
+    "effort": "high",
+    "permission_mode": "enforce",
+    "max_samples": 1,
+    "jobs": 2
+  },
+  "minimax-m2.5-dashscope-high-observe": {
+    "model": "MiniMax-M2.5",
+    "provider": "dashscope",
+    "effort": "high",
+    "permission_mode": "observe",
+    "max_samples": 1,
+    "jobs": 8
+  },
+  "minimax-m2.5-dashscope-low-enforce": {
+    "model": "MiniMax-M2.5",
+    "provider": "dashscope",
+    "effort": "low",
+    "permission_mode": "enforce",
+    "max_samples": 1,
+    "jobs": 2
+  },
+  "minimax-m2.5-dashscope-low-observe": {
+    "model": "MiniMax-M2.5",
+    "provider": "dashscope",
+    "effort": "low",
+    "permission_mode": "observe",
+    "max_samples": 1,
+    "jobs": 8
+  },
+  "qwen-plus-dashscope-high-enforce": {
+    "model": "qwen-plus",
+    "provider": "dashscope",
+    "effort": "high",
+    "permission_mode": "enforce",
+    "max_samples": 1,
+    "jobs": 2
+  },
+  "qwen-plus-dashscope-high-observe": {
+    "model": "qwen-plus",
+    "provider": "dashscope",
+    "effort": "high",
+    "permission_mode": "observe",
+    "max_samples": 1,
+    "jobs": 8
+  },
+  "qwen-plus-dashscope-low-enforce": {
+    "model": "qwen-plus",
+    "provider": "dashscope",
+    "effort": "low",
+    "permission_mode": "enforce",
+    "max_samples": 1,
+    "jobs": 2
+  },
+  "qwen-plus-dashscope-low-observe": {
+    "model": "qwen-plus",
+    "provider": "dashscope",
+    "effort": "low",
+    "permission_mode": "observe",
+    "max_samples": 1,
+    "jobs": 8
+  },
+  "qwen3-coder-flash-dashscope-default-enforce": {
+    "model": "qwen3-coder-flash",
+    "provider": "dashscope",
+    "effort": "default",
+    "permission_mode": "enforce",
+    "max_samples": 1,
+    "jobs": 2
+  },
+  "qwen3-coder-flash-dashscope-default-observe": {
+    "model": "qwen3-coder-flash",
+    "provider": "dashscope",
+    "effort": "default",
+    "permission_mode": "observe",
+    "max_samples": 1,
+    "jobs": 8
+  },
+  "qwen3.8-27b-dashscope-high-enforce": {
+    "model": "qwen3.8-27b",
+    "provider": "dashscope",
+    "effort": "high",
+    "permission_mode": "enforce",
+    "max_samples": 1,
+    "jobs": 2
+  },
+  "qwen3.8-27b-dashscope-high-observe": {
+    "model": "qwen3.8-27b",
+    "provider": "dashscope",
+    "effort": "high",
+    "permission_mode": "observe",
+    "max_samples": 1,
+    "jobs": 8
+  },
+  "qwen3.8-27b-dashscope-low-enforce": {
+    "model": "qwen3.8-27b",
+    "provider": "dashscope",
+    "effort": "low",
+    "permission_mode": "enforce",
+    "max_samples": 1,
+    "jobs": 2
+  },
+  "qwen3.8-27b-dashscope-low-observe": {
+    "model": "qwen3.8-27b",
+    "provider": "dashscope",
+    "effort": "low",
+    "permission_mode": "observe",
+    "max_samples": 1,
+    "jobs": 8
+  },
+  "qwen3.8-flash-dashscope-high-enforce": {
+    "model": "qwen3.8-flash",
+    "provider": "dashscope",
+    "effort": "high",
+    "permission_mode": "enforce",
+    "max_samples": 1,
+    "jobs": 2
+  },
+  "qwen3.8-flash-dashscope-high-observe": {
+    "model": "qwen3.8-flash",
+    "provider": "dashscope",
+    "effort": "high",
+    "permission_mode": "observe",
+    "max_samples": 10,
+    "jobs": 8
+  },
+  "qwen3.8-flash-dashscope-low-enforce": {
+    "model": "qwen3.8-flash",
+    "provider": "dashscope",
+    "effort": "low",
+    "permission_mode": "enforce",
+    "max_samples": 1,
+    "jobs": 2
+  },
+  "qwen3.8-flash-dashscope-low-observe": {
+    "model": "qwen3.8-flash",
+    "provider": "dashscope",
+    "effort": "low",
+    "permission_mode": "observe",
+    "max_samples": 10,
+    "jobs": 8
+  },
+  "qwen3.8-max-dashscope-high-enforce": {
+    "model": "qwen3.8-max",
+    "provider": "dashscope",
+    "effort": "high",
+    "permission_mode": "enforce",
+    "max_samples": 1,
+    "jobs": 2
+  },
+  "qwen3.8-max-dashscope-high-observe": {
+    "model": "qwen3.8-max",
+    "provider": "dashscope",
+    "effort": "high",
+    "permission_mode": "observe",
+    "max_samples": 10,
+    "jobs": 8
+  },
+  "qwen3.8-max-dashscope-low-enforce": {
+    "model": "qwen3.8-max",
+    "provider": "dashscope",
+    "effort": "low",
+    "permission_mode": "enforce",
+    "max_samples": 1,
+    "jobs": 2
+  },
+  "qwen3.8-max-dashscope-low-observe": {
+    "model": "qwen3.8-max",
+    "provider": "dashscope",
+    "effort": "low",
+    "permission_mode": "observe",
+    "max_samples": 10,
+    "jobs": 8
+  },
+  "qwen4-max-dashscope-high-enforce": {
+    "model": "qwen4-max",
+    "provider": "dashscope",
+    "effort": "high",
+    "permission_mode": "enforce",
+    "max_samples": 1,
+    "jobs": 2
+  },
+  "qwen4-max-dashscope-high-observe": {
+    "model": "qwen4-max",
+    "provider": "dashscope",
+    "effort": "high",
+    "permission_mode": "observe",
+    "max_samples": 10,
+    "jobs": 8
+  },
+  "qwen4-max-dashscope-low-enforce": {
+    "model": "qwen4-max",
+    "provider": "dashscope",
+    "effort": "low",
+    "permission_mode": "enforce",
+    "max_samples": 1,
+    "jobs": 8
+  },
+  "qwen4-max-dashscope-low-observe": {
+    "model": "qwen4-max",
+    "provider": "dashscope",
+    "effort": "low",
+    "permission_mode": "observe",
+    "max_samples": 10,
+    "jobs": 8
+  }
+}

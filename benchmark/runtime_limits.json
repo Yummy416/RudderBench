@@ -1,0 +1,5 @@
+{
+  "sample_timeout_seconds": 1200,
+  "client_output_tokens": 16384,
+  "model_request_limit": 36
+}
